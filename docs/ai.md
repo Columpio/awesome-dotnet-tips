@@ -3,6 +3,7 @@
 ## 📘 Resources
 - [Hannibal046/Awesome-LLM](https://github.com/Hannibal046/Awesome-LLM)
 - [dair-ai/ML-YouTube-Courses](https://github.com/dair-ai/ML-YouTube-Courses)
+- [explyt/explyt](https://github.com/explyt/explyt) - AI agent for JetBrains Rider that helps with debugging, refactoring, and static analysis of .NET projects directly inside the IDE.
 
 ## 📕 Articles
 - [Reviewing GitHub Copilot by Building a Deck of Cards](https://programmingpercy.tech/blog/reviewing-github-copilot-by-building-deck-of-cards/)
